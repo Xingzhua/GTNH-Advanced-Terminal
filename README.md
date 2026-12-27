@@ -1,5 +1,7 @@
 # 天工尺 · GTNH Advanced Terminal
 
+> **GTQT / Minecraft 1.12.2 移植测试版：** 本 fork 的 `gtqt-1.12.2` 分支在 [ports/gtqt-1.12.2](ports/gtqt-1.12.2/README.md) 提供独立源码、构建说明和资源授权文件。当前版本为 `1.1.0-gtqt-test2`，包含 GTQT 模型路径兼容修复；完整游戏内验证仍待完成。下文保留上游 GTNH 1.7.10 项目说明。
+
 **方寸之间，量尽千机。** 天工尺是原来的「高级终端」，可在真实世界中预览、定位、搭建、替换和拆除多方块机器。v2.2.1 面向 GTNH 2.9.3（Minecraft 1.7.10）。原有终端、配方和设置继续可用，物品 ID 仍为 `gtnhterminal:advanced_terminal`。
 
 从[发行页](https://github.com/FJXRichard/GTNH-Advanced-Terminal/releases/latest)下载正式版 JAR，放进整合包的 `mods` 目录。升级时先移出旧版 JAR。**联机时请同时更新客户端和服务端。** 投影按键由客户端读取，换件、扣料和回收由服务端执行。发行页也提供源码压缩包。

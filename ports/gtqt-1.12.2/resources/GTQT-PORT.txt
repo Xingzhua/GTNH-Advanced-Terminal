@@ -1,0 +1,12 @@
+GTQT test build 1.1.0-gtqt-test2 (2026-12-27). Code: LGPL-3.0.
+Includes a gregtech model entry for GTQTCore's MetaItem model redirect.
+This is a modified version of GTM Advanced Terminal 1.0.0 for Minecraft 1.12.2.
+The original model, recipe, notices and translations are retained.
+The animated GTM icon is replaced by the unmodified 32x32 item texture from
+Tian Gong Ruler 2.2.1 by FJXRichard (assets/gtnhterminal/textures/items/advanced_terminal.png).
+This texture is separately licensed under the terms in TianGongRuler-LICENSE.txt.
+The settings interface and structure handling have been rewritten for the GTQT fork.
+The layout and interaction ideas are inspired by Tian Gong Ruler by FJXRichard.
+No GTNH bytecode, StructureLib or Minecraft/Forge libraries are included.
+The original DISTRIBUTION.md and NOTICE describe the upstream release, not this port.
+See README.md in the matching source ZIP for the current build and test instructions.

@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "gtmadvancedterminal",
+    "name": "GTM Advanced Terminal: GTQT",
+    "description": "GTQT multiblock terminal with structure preview, material estimates, construction, replacement and confirmed casing recovery.",
+    "version": "1.1.0-gtqt-test2",
+    "mcversion": "1.12.2",
+    "authorList": ["Extra_RawStyle"],
+    "credits": "Based on GTMThings by liansishen and the standalone GTM Advanced Terminal. Item texture and interface inspiration: Tian Gong Ruler by FJXRichard.",
+    "dependencies": ["gregtech", "appliedenergistics2", "gtqtcore"]
+  }
+]
